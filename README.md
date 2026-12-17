@@ -28,10 +28,10 @@ Me chamo Larissa Vitória Kich, tenho 20 anos e sou natural do Rio Grande do Sul
     </a>
 <a href="https://www.linkedin.com/in/arthur-morais-238273424/">
     <img
-        src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-white?logo=linkedin&logoColor=0A66C2&style=for-the-badge"
+        src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"
         alt="LinkedIn"
-        title="Meu LinkedIn"
     />
+</a>
 </a>
     />
 </a>
