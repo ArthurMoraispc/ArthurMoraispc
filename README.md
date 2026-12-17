@@ -31,18 +31,7 @@ Me chamo Larissa Vitória Kich, tenho 20 anos e sou natural do Rio Grande do Sul
         src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Connect-0A66C2?logo=linkedin-white&logoColor=blue&style=for-the-badge"
         alt="LinkedIn"
         title="Meu LinkedIn"
-    />
-/a>
-</a>
-</a>
-    />
-</a>
-    />
-</a>
-    />
-</a>
-        />
-    </a>
+ 
 </p>
 
 ---
