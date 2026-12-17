@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Arthur Morais
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedor FullStack`**
 
 Me chamo Arthur Morais Santos, tenho 17 anos e sou natural de São Paulo. Ainda estou cursando o ensino médio na Etec Rio Grande da Serra, com o curso técnico em Desenvolvimento de Sistemas. Atualmente, estou estudando sobre Tecnologia e aprendendo um pouco a cada dia sobre progamação e aplicando um pouco do que eu sei em alguns projetos. Sou apaixonado por tecnologia e compartilho meu conhecimento através do meu Github, aonde eu desenvolvo alguns projetos que venho fazendo para diversas pessoas.
 
@@ -186,14 +186,20 @@ Me chamo Arthur Morais Santos, tenho 17 anos e sou natural de São Paulo. Ainda 
 
 ### 📊 Estatísticas
 
-<p align="center">
+
+<h2 align="center">📊 Estatísticas</h2>
+
+<div align="center">
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=ArthurMoraispc&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    width="400"
+    src="https://github-readme-stats.vercel.app/api?username=ArthurMoraispc&show_icons=true&theme=tokyonight&locale=pt-br&card_width=400"
   />
 
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurMoraispc&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+    width="400"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurMoraispc&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=6&card_width=400"
   />
-</p>
+</div>
+****
