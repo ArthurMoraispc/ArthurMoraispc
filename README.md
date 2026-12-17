@@ -202,4 +202,4 @@ Me chamo Arthur Morais Santos, tenho 17 anos e sou natural de São Paulo. Ainda 
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurMoraispc&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=6&card_width=400"
   />
 </div>
-****
+
